@@ -20,4 +20,4 @@ python -m venv venv           # 가상환경 만들기
 source venv/bin/activate      # (Mac/Linux)
 venv\Scripts\activate         # (Windows)
 
-python -m uvicorn main:app --reload
+python -m uvicorn main_test:app --reload

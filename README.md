@@ -1,11 +1,14 @@
-Branch 로 특정 기능 추가할때마다 버젼을 나눠주세요
+![이미지 대체 텍스트](images/image1.png)
+![이미지 대체 텍스트](images/image2.png)
+![이미지 대체 텍스트](images/image3.png)
+![이미지 대체 텍스트](images/image4.png)
 
-2025/03/28/최성규 합류
+## overview
 
-testing
+This project is an AI-based calorie analysis application that automatically recognizes food items from images and provides calorie and nutritional information.
 
-asdfgh
+## Tech Stack
 
-현재 프론트엔드는 변경 완료되었고 
-문제는 음식이름이랑 index랑 예측이 안맞음 index로는 올바르게 예측하는데 이름을 이상하게 불러옴
-node.js 깔고 install sweetalarm2 를 깔아줘야함
+Frontend : React
+
+Backend : FastAPI, MobileNetV2(AI)

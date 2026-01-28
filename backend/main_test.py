@@ -293,6 +293,7 @@ async def get_food_info_endpoint(food_name: str):
 # 테스트 엔드포인트 추가
 @app.get("/test/")
 async def test_endpoint():
+    print("ddddddddddddddddddddddddddd3")
     print("테스트 엔드포인트 호출됨")
     return {"message": "test"}
 
